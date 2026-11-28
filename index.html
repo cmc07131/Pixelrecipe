@@ -492,7 +492,41 @@
       updatedAt: Date.now() - 200
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO];
+
+    const DEMO_MAYOU_RICE = {
+      id: "demo-mayou-rice",
+      title: "鐙鐵鍋麻油雞炊飯",
+      servings: "2–3 人份",
+      time: "約 50 分鐘（另加香菇泡發 2 小時）",
+      cuisines: ["中式", "台式", "家常"],
+      cover: "images/recipe-mayou-rice.jpg",
+      ingredients: [
+        { name: "白米", text: "白米 1 杯，洗淨後泡水 20 分鐘至發白", image: "images/ing-raw-rice.jpg" },
+        { name: "去骨雞腿肉", text: "去骨雞腿肉 300 克，切 3x3cm 塊；醃料：鹽同白胡椒 ½ 小匙、米酒 1 大匙，醃 10 分鐘", image: "images/ing-chicken.jpg" },
+        { name: "黑麻油", text: "黑麻油 5 大匙", image: "images/ing-sesame-oil.jpg" },
+        { name: "食用油", text: "食用油 1 大匙", image: "images/ing-cooking-oil.jpg" },
+        { name: "薑", text: "薑片 10 片", image: "images/ing-ginger.jpg" },
+        { name: "蒜頭", text: "蒜頭 8 顆", image: "images/ing-garlic.jpg" },
+        { name: "蔥", text: "蔥 1 支，切蔥花", image: "images/ing-scallion.jpg" },
+        { name: "乾香菇", text: "乾香菇 6 朵，洗淨泡發 2 小時後切絲", image: "images/ing-shiitake.jpg" },
+        { name: "香菇水", text: "香菇水 300 cc（泡香菇嘅水要留低）", image: "images/ing-mushroom-water.jpg" },
+        { name: "米酒", text: "米酒 30 cc（另加醃料 1 大匙）", image: "images/ing-sake.jpg" },
+        { name: "醬油", text: "醬油 2 大匙", image: "images/ing-soy.jpg" },
+        { name: "白胡椒粉", text: "白胡椒粉 ½ 小匙（另加醃料 ½ 小匙）", image: "images/ing-white-pepper.jpg" },
+        { name: "鹽", text: "鹽 醃料用 ½ 小匙；炒香菇時再落少許", image: "images/ing-salt.jpg" }
+      ],
+      steps: [
+        { text: "薑切片、蔥切蔥花、乾香菇洗淨泡發 2 小時後切絲（香菇水要留）。雞肉切 3x3cm 塊，用鹽同白胡椒 ½ 小匙、米酒 1 大匙醃 10 分鐘。白米洗淨泡水 20 分鐘至發白備用；白米泡過會由透明變成白色，之後比較容易煮熟。", image: "images/step-mayou-prep.jpg", tags: ["切配"] },
+        { text: "鍋內下黑麻油同食用油，冷油冷鍋放入薑片，中小火煅至薑片捲曲（約 10–12 分鐘），接著放入香菇同鹽炒香，再下雞肉炒至半熟備用。", image: "images/step-mayou-fry.jpg", tags: ["煎炒"] },
+        { text: "加入米酒大火滾煮揮發酒氣，再下醬油、白胡椒粉拌炒均勻，接著下白米同香菇水蓋過米，大火煮滾轉小火，蓋上鍋蓋煮 15 分鐘。", image: "images/step-mayou-cook.jpg", tags: ["燉煮"] },
+        { text: "關火燜 15 分鐘，開蓋翻拌均勻，最後撒上蔥花即完成。", image: "images/step-mayou-serve.jpg", tags: ["完成"] }
+      ],
+      notes: "家常麻油雞炊飯（做法參考 e.g.kitchen）。麻油混合食用油可提高發煙點，令麻油不易發苦。香菇泡發嘅水要留低用來煮飯。白米必須泡至發白／不透明，先至容易煮熟。用鑄鐵鍋最合適，不過有蓋嘅鍋都可以。材料有蒜頭 8 顆，原文步驟冇寫幾時落；建議同薑一併下鍋煅香。",
+      createdAt: Date.now() - 100,
+      updatedAt: Date.now() - 100
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE];
 
     let recipes = load();
     SEED.forEach(demo => {
