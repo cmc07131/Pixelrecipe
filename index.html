@@ -461,7 +461,38 @@
       updatedAt: Date.now() - 300
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON];
+
+    const DEMO_STUFATO = {
+      id: "demo-stufato",
+      title: "意大利燉羊肉 stufato d'agnello",
+      servings: "2–3 人份",
+      time: "約 1 小時",
+      cuisines: ["意式", "西式", "燉煮"],
+      cover: "images/recipe-stufato.jpg",
+      ingredients: [
+        { name: "羊肉", text: "羊肩肉／羊腿肉 大概 800 g，切粒（唔好切太細）", image: "images/ing-lamb.jpg" },
+        { name: "洋蔥", text: "洋蔥 半個，切條", image: "images/ing-onion.jpg" },
+        { name: "紅蘿蔔", text: "紅蘿蔔 2–3 條，切粒", image: "images/ing-carrot.jpg" },
+        { name: "蒜頭", text: "蒜頭 4–5 粒", image: "images/ing-garlic.jpg" },
+        { name: "白酒", text: "白酒／米酒 大概兩湯匙", image: "images/ing-white-wine.jpg" },
+        { name: "罐頭蕃茄", text: "罐頭蕃茄 半罐", image: "images/ing-canned-tomato.jpg" },
+        { name: "水", text: "水（蓋過材料即可）", image: "images/ing-water.jpg" },
+        { name: "薯仔", text: "薯仔／馬鈴薯 3 個細的，切粒", image: "images/ing-potato.jpg" },
+        { name: "鹽", text: "鹽 適量", image: "images/ing-salt.jpg" },
+        { name: "香草", text: "香草（迷迭香／百里香等，適量）", image: "images/ing-herbs.jpg" }
+      ],
+      steps: [
+        { text: "羊肉切粒，唔好切太細；用中大火，加點鹽煎到表面焦脆，撈起備用。", image: "images/step-stufato-sear.jpg", tags: ["煎炒"] },
+        { text: "鍋仔唔用洗，加點鹽炒洋蔥同紅蘿蔔，稍為炒香後加入蒜頭炒香。", image: "images/step-stufato-saute.jpg", tags: ["炒香"] },
+        { text: "加入酒把底下黏鍋的刮乾淨；酒差不多蒸發後，將煎好嘅羊肉放回鍋，再加入罐頭蕃茄、水和香草。水蓋過材料就可以。", image: "images/step-stufato-deglaze.jpg", tags: ["燉煮"] },
+        { text: "開大火煮滾，再調小火一點微微滾煮 30 分鐘直到羊肉變軟，再加入馬鈴薯，煮多 15 分鐘，最後調味就完成。", image: "images/step-stufato-simmer.jpg", tags: ["完成"] }
+      ],
+      notes: "家常 stufato。原作法提到鹽同香草，所以補入材料表。水蓋過材料即可。馬鈴薯遲啲先落，以免煮到散。",
+      createdAt: Date.now() - 200,
+      updatedAt: Date.now() - 200
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO];
 
     let recipes = load();
     SEED.forEach(demo => {
