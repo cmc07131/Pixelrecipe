@@ -526,7 +526,39 @@
       updatedAt: Date.now() - 100
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE];
+
+    const DEMO_CREAM_MUSHROOM_CHICKEN = {
+      id: "demo-cream-mushroom-chicken",
+      title: "奶油蘑菇燉雞",
+      servings: "約 3–4 人份",
+      time: "約 40 分鐘（另加醃製 15 分鐘）",
+      cuisines: ["西式", "法式", "家常"],
+      cover: "images/recipe-cream-mushroom-chicken.jpg",
+      ingredients: [
+        { name: "去骨雞腿肉", text: "去骨連皮雞腿肉 約 6 塊", image: "images/ing-chicken.jpg" },
+        { name: "黑胡椒", text: "黑胡椒 適量", image: "images/ing-black-pepper.jpg" },
+        { name: "海鹽", text: "海鹽 適量", image: "images/ing-salt.jpg" },
+        { name: "料酒", text: "料酒 適量（約 1 湯匙；若無料酒可用清酒，味道同米酒唔同）", image: "images/ing-sake.jpg" },
+        { name: "橄欖油", text: "橄欖油 適量", image: "images/ing-olive-oil.jpg" },
+        { name: "洋蔥", text: "洋蔥 適量，切粒（片中似紅洋蔥）", image: "images/ing-onion.jpg" },
+        { name: "口蘑", text: "口蘑 適量，切片", image: "images/ing-button-mushroom.jpg" },
+        { name: "松茸鮮雞湯湯料", text: "松茸鮮雞湯湯料 1 包（百山祖或同類）", image: "images/ing-soup-base.jpg" },
+        { name: "淡忌廉／淡奶油", text: "淡忌廉／淡奶油 適量", image: "images/ing-cream.jpg" }
+      ],
+      steps: [
+        { text: "去骨雞腿肉加黑胡椒、海鹽同料酒，醃 15 分鐘。", image: "images/step-cmc-marinade.jpg", tags: ["醃製"] },
+        { text: "鍋中倒橄欖油，煎雞腿肉至焦黃，夾出備用。", image: "images/step-cmc-sear.jpg", tags: ["煎炒"] },
+        { text: "唔使洗鍋，炒香洋蔥同口蘑。", image: "images/step-cmc-saute.jpg", tags: ["炒香"] },
+        { text: "加入 1 包松茸鮮雞湯湯料，拌勻。", image: "images/step-cmc-soup-base.jpg", tags: ["調味"] },
+        { text: "將雞腿肉放回鍋，蓋上蓋，小火煮 10 分鐘。", image: "images/step-cmc-simmer.jpg", tags: ["燉煮"] },
+        { text: "淋上淡忌廉／淡奶油，再煮 5 分鐘，至醬汁奶香濃郁。", image: "images/step-cmc-cream.jpg", tags: ["完成"] }
+      ],
+      notes: "家常奶油蘑菇燉雞（做法參考 lenalcy.27 短片；片中標題係「奶油蘑菇燉雞」，說明寫「米其林同款奶油燉雞」）。湯料用百山祖松茸鮮雞湯湯料，內包係菇絲加濃縮湯汁。如果買唔到呢包，可用無糖雞湯再加蘑菇，按口味調味，唔好硬套一個假配方。短片冇標克數，所以份量用「適量／約 6 塊」；約 6 塊雞腿肉，估 3–4 人份。香菜／番茜只係留言建議，片中冇用，可作可選裝飾。",
+      createdAt: Date.now() - 50,
+      updatedAt: Date.now() - 50
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN];
 
     let recipes = load();
     SEED.forEach(demo => {
