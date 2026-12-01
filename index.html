@@ -592,7 +592,32 @@
       updatedAt: Date.now() - 40
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS];
+    const DEMO_SHIOKOMBU_CABBAGE = {
+      id: "demo-shiokombu-cabbage",
+      title: "日式鹽昆布高麗菜",
+      servings: "約 2 人份",
+      time: "約 10 分鐘（另加放置 5 分鐘）",
+      cuisines: ["日式", "家常"],
+      cover: "images/recipe-shiokombu-cabbage.jpg",
+      ingredients: [
+        { name: "高麗菜", text: "高麗菜 200g", image: "images/ing-cabbage.jpg" },
+        { name: "鹽昆布", text: "鹽昆布 10g", image: "images/ing-salted-kombu.jpg" },
+        { name: "蒜頭泥", text: "蒜頭泥 1/2 小匙", image: "images/ing-garlic.jpg" },
+        { name: "芝麻油", text: "芝麻油 1/2 大匙", image: "images/ing-sesame-oil.jpg" }
+      ],
+      steps: [
+        { text: "高麗菜切件。", image: "images/step-skc-cut.jpg", tags: ["切件"] },
+        { text: "蒜頭磨成蒜頭泥。", image: "images/step-skc-grate.jpg", tags: ["備料"] },
+        { text: "切好的高麗菜同蒜泥放進袋子裡面，然後加入鹽昆布；喜歡的話淋上少許芝麻油。", image: "images/step-skc-bag.jpg", tags: ["調味"] },
+        { text: "把袋子封起來，揉一揉之後，放置大概 5 分鐘。", image: "images/step-skc-rest.jpg", tags: ["靜置"] },
+        { text: "盛到碗裡即可。當便當菜或下酒菜都適合。", image: "images/step-skc-serve.jpg", tags: ["完成"] }
+      ],
+      notes: "日式鹽昆布高麗菜（做法跟 masa_cookingram／Masa Yamashita 短片畫面同字幕、帖文說明寫入）。帖文標題叫「筷子停不下來的日式鹽昆布高麗菜」，亦寫日文名「塩昆布キャベツ」。份量跟帖文：2 人份；高麗菜 200g、鹽昆布 10g、蒜頭泥 1/2 小匙、芝麻油 1/2 大匙。片中高麗菜係生切涼拌，冇焯水。片中用市售鹽昆布（くらこん 塩こんぶ）。字幕話「喜歡的話可以淋上 一點芝麻油」，但說明已列芝麻油 1/2 大匙，所以照說明寫入。片中亦提到鹽昆布可以做成泡飯或捏成飯糰，唔係呢道菜步驟。留言有人問高麗菜係唔係生的，以及想睇鹽昆布飯糰做法，冇額外配料。",
+      createdAt: Date.now() - 30,
+      updatedAt: Date.now() - 30
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE];
 
     let recipes = load();
     SEED.forEach(demo => {
