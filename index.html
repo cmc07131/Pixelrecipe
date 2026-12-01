@@ -558,7 +558,41 @@
       updatedAt: Date.now() - 50
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN];
+    const DEMO_POTATO_WINGS = {
+      id: "demo-potato-wings",
+      title: "薯仔炆雞翼",
+      servings: "約 2–3 人份",
+      time: "約 30 分鐘（另加醃製數小時）",
+      cuisines: ["粵菜", "家常"],
+      cover: "images/recipe-potato-wings.jpg",
+      ingredients: [
+        { name: "雞翼中", text: "雞翼中 約 9 隻", image: "images/ing-chicken-wing.jpg" },
+        { name: "薯仔", text: "薯仔 2 個，去皮切塊", image: "images/ing-potato.jpg" },
+        { name: "洋蔥", text: "洋蔥 1 個，切件", image: "images/ing-onion.jpg" },
+        { name: "乾蔥", text: "乾蔥 1 個，切碎", image: "images/ing-shallot.jpg" },
+        { name: "蒜頭", text: "蒜頭 1 瓣", image: "images/ing-garlic.jpg" },
+        { name: "蠔油", text: "蠔油 適量", image: "images/ing-oyster-sauce.jpg" },
+        { name: "調味粉", text: "調味粉 適量（片中未標明是鹽、糖、雞粉還是生粉）", image: "images/ing-seasoning-powder.jpg" },
+        { name: "酒", text: "酒 適量（片中只寫「酒」；可用料酒或紹興酒）", image: "images/ing-sake.jpg" },
+        { name: "油", text: "油 適量", image: "images/ing-cooking-oil.jpg" },
+        { name: "水", text: "水 適量", image: "images/ing-water.jpg" },
+        { name: "沙茶醬", text: "沙茶醬 適量（片中話加點更好吃）", image: "images/ing-shacha.jpg" },
+        { name: "蔥", text: "蔥花 適量", image: "images/ing-scallion.jpg" }
+      ],
+      steps: [
+        { text: "雞翼中間切一刀，加蠔油同調味粉拌勻，醃幾小時。", image: "images/step-pw-marinade.jpg", tags: ["醃製"] },
+        { text: "用中小火煎香表皮，夾出備用。", image: "images/step-pw-sear.jpg", tags: ["煎炒"] },
+        { text: "原鍋把洋蔥、乾蔥、蒜頭炒香，加點酒爆香。", image: "images/step-pw-saute.jpg", tags: ["炒香"] },
+        { text: "再加薯仔，煎到有點焦香。", image: "images/step-pw-potato.jpg", tags: ["煎炒"] },
+        { text: "加水，再加蠔油調味（重點是蠔油）；可加點沙茶醬更好吃。小火煮 10 分鐘。", image: "images/step-pw-season.jpg", tags: ["調味"] },
+        { text: "再加回雞翼炆多 5 分鐘。盛起，灑蔥花，淋上醬汁即可。", image: "images/step-pw-simmer.jpg", tags: ["完成"] }
+      ],
+      notes: "家常薯仔炆雞翼（做法跟 foodieee.alan 短片畫面同字幕寫入；帖文標示【Repost】，片中標題同說明都叫「薯仔炆雞翼」，英文字幕寫 Braised Chicken Wings with Potatoes）。片中用舊庄特級蠔油，話重點是蠔油，加點沙茶醬更好吃。醃製同炆煮時都有加白色粉狀調味，但字幕只寫「調味料／調味很簡單」，冇標明是鹽、糖、雞粉還是生粉，所以寫「調味粉 適量」，唔好硬套一個假配方。片中冇標克數，份量用可見數量：約 9 隻雞翼中、薯仔 2 個、洋蔥 1 個、乾蔥 1 個、蒜頭 1 瓣，估 2–3 人份。酒只寫「加點酒」，可用料酒或紹興酒。原片叫人留言要食譜，呢度只根據畫面同字幕整理。",
+      createdAt: Date.now() - 40,
+      updatedAt: Date.now() - 40
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS];
 
     let recipes = load();
     SEED.forEach(demo => {
