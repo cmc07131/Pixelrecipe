@@ -686,7 +686,44 @@
       updatedAt: Date.now() - 10
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE];
+    const DEMO_SALMON_KALE_RISOTTO = {
+      id: "demo-salmon-kale-risotto",
+      title: "鮭魚&羽衣甘藍燉飯",
+      servings: "約 1 人份",
+      time: "約 25 分鐘",
+      cuisines: ["日式", "西式", "家常"],
+      cover: "images/recipe-salmon-kale-risotto.jpg",
+      ingredients: [
+        { name: "鮭魚", text: "鮭魚 1/2 片", image: "images/ing-salmon.jpg" },
+        { name: "鹽巴", text: "鹽巴 少許", image: "images/ing-salt.jpg" },
+        { name: "黑胡椒", text: "黑胡椒 少許", image: "images/ing-black-pepper.jpg" },
+        { name: "奶油", text: "奶油 1 大匙", image: "images/ing-butter.jpg" },
+        { name: "金針菇", text: "金針菇 50g", image: "images/ing-enoki.jpg" },
+        { name: "洋蔥", text: "洋蔥 1/4 個", image: "images/ing-onion.jpg" },
+        { name: "蒜頭", text: "蒜頭 3 粒", image: "images/ing-garlic.jpg" },
+        { name: "羽衣甘藍", text: "羽衣甘藍 2 把", image: "images/ing-kale.jpg" },
+        { name: "雞高湯", text: "雞高湯 200cc", image: "images/ing-chicken-stock.jpg" },
+        { name: "鮮奶油", text: "鮮奶油 60cc", image: "images/ing-cream.jpg" },
+        { name: "味醂", text: "味醂 1/2 大匙", image: "images/ing-mirin.jpg" },
+        { name: "醬油", text: "醬油 2 小匙", image: "images/ing-soy.jpg" },
+        { name: "起司粉", text: "起司粉 1 大匙", image: "images/ing-parmesan.jpg" },
+        { name: "白飯", text: "白飯 200g", image: "images/ing-rice.jpg" },
+        { name: "披薩起司", text: "披薩起司 50g", image: "images/ing-shredded-cheese.jpg" }
+      ],
+      steps: [
+        { text: "羽衣甘藍切碎，金針菇去根切段，洋蔥切丁，蒜頭切碎。鮭魚切丁，灑少許鹽巴。", image: "images/step-risotto-prep.jpg", tags: ["備料"] },
+        { text: "熱鍋把鮭魚煎到表面略上色，盛起備用。", image: "images/step-risotto-sear.jpg", tags: ["煎"] },
+        { text: "同一鍋加奶油，炒香蒜頭、洋蔥同金針菇。", image: "images/step-risotto-saute.jpg", tags: ["炒香"] },
+        { text: "倒入雞高湯同鮮奶油，加味醂同醬油。", image: "images/step-risotto-season.jpg", tags: ["調味"] },
+        { text: "放入羽衣甘藍同起司粉拌勻，再加入白飯拌勻，灑鹽巴同黑胡椒，把煎好的鮭魚放回鍋裡，再灑上部分披薩起司。", image: "images/step-risotto-mix.jpg", tags: ["拌入"] },
+        { text: "盛到盤裡，再灑披薩起司，用噴槍把表面起司烤到上色即可。", image: "images/step-risotto-serve.jpg", tags: ["完成"] }
+      ],
+      notes: "鮭魚&羽衣甘藍燉飯（做法跟 masa_cookingram／Masa Yamashita 短片畫面同字幕、帖文說明寫入）。帖文標題叫「Salmon&Kale Wafu Risotto 鮭魚&羽衣甘藍燉飯｜MASA料理」，亦寫日文名「サーモン＆ケールクリームリゾット」（原帖日文有重複的「＆」，這裡只引一次）。份量跟帖文：1 人份。這道係用已煮熟的白飯拌入奶汁，唔係生米慢慢煮的傳統燉飯。煎鮭魚時鍋裡已有油，畫面冇標油名同份量，所以唔另列材料。鮭魚切丁後先灑鹽巴；拌入白飯後畫面另標「鹽&黑胡椒」，用木磨把胡椒磨進鍋裡。披薩起司會先灑一部分在鍋裡，盛盤後再灑一次，再用噴槍把表面起司烤到上色。留言有人問白米係咪冷凍過，說明冇寫冷凍，唔當額外步驟或材料。片中冇計時，時間係按步驟估計約 25 分鐘。",
+      createdAt: Date.now() - 5,
+      updatedAt: Date.now() - 5
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO];
 
     let recipes = load();
     SEED.forEach(demo => {
