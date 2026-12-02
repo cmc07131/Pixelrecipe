@@ -654,7 +654,39 @@
       updatedAt: Date.now() - 20
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES];
+    const DEMO_ONE_POT_MACARONI_CHEESE = {
+      id: "demo-one-pot-macaroni-cheese",
+      title: "一鍋到底起司通心粉",
+      servings: "約 1 人份",
+      time: "約 15 分鐘",
+      cuisines: ["西式", "家常"],
+      cover: "images/recipe-one-pot-macaroni-cheese.jpg",
+      ingredients: [
+        { name: "通心粉", text: "通心粉 50g", image: "images/ing-macaroni.jpg" },
+        { name: "火腿", text: "火腿 2 片", image: "images/ing-ham.jpg" },
+        { name: "牛奶", text: "牛奶 200cc", image: "images/ing-milk.jpg" },
+        { name: "鮮奶油", text: "鮮奶油 50cc", image: "images/ing-cream.jpg" },
+        { name: "奶油", text: "奶油 10g", image: "images/ing-butter.jpg" },
+        { name: "起司絲", text: "起司絲 50g", image: "images/ing-shredded-cheese.jpg" },
+        { name: "鹽巴", text: "鹽巴 少許", image: "images/ing-salt.jpg" },
+        { name: "黑胡椒", text: "黑胡椒 少許", image: "images/ing-black-pepper.jpg" },
+        { name: "黃芥末籽醬", text: "黃芥末籽醬 1/2 小匙", image: "images/ing-dijon-mustard.jpg" },
+        { name: "醬油", text: "醬油 1/2 小匙", image: "images/ing-soy.jpg" },
+        { name: "味醂", text: "味醂 1/2 小匙", image: "images/ing-mirin.jpg" }
+      ],
+      steps: [
+        { text: "鍋裡倒入牛奶同鮮奶油，開火後放入未煮過的通心粉，邊煮邊拌到麵變軟、湯汁收少。", image: "images/step-mac-dairy.jpg", tags: ["煮麵"] },
+        { text: "火腿切條後放入，拌勻。", image: "images/step-mac-ham.jpg", tags: ["拌入"] },
+        { text: "放入起司絲拌到融化，再加入奶油拌勻。", image: "images/step-mac-cheese.jpg", tags: ["拌入"] },
+        { text: "加入黃芥末籽醬、醬油同味醂，拌勻。", image: "images/step-mac-season.jpg", tags: ["調味"] },
+        { text: "盛到盤裡，灑少許鹽巴同黑胡椒即可。", image: "images/step-mac-serve.jpg", tags: ["完成"] }
+      ],
+      notes: "一鍋到底起司通心粉（做法跟 masa_cookingram／Masa Yamashita 短片畫面同字幕、帖文說明寫入）。帖文標題叫「一鍋到底起司通心粉／One Pot Macaroni&Cheese」，亦寫日文名「ワンパンマカロニチーズ」。份量跟帖文：1 人份。通心粉係直接放進牛奶同鮮奶油裡煮熟，唔使另鍋汆水。片中加入火腿後先標「起司」拌入起司絲，之後先標「奶油」再落牛油，步驟跟畫面順序。說明寫「鹽巴&黑胡椒 少許」，片中煮的時候冇單獨標出下鍋時機，完成盤面有明顯黑胡椒，所以寫成盛盤後灑上。片中盛盤後亦灑了綠色香草碎，說明未列這項配料，唔當正式材料。畫面裡的黃芥末籽醬標「Dijon mustard」，係帶籽的黃芥末籽醬。片中冇計時，時間係按步驟估計約 15 分鐘。留言只係稱讚，冇額外配料。",
+      createdAt: Date.now() - 10,
+      updatedAt: Date.now() - 10
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE];
 
     let recipes = load();
     SEED.forEach(demo => {
