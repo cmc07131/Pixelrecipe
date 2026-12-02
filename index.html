@@ -617,7 +617,44 @@
       updatedAt: Date.now() - 30
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE];
+    const DEMO_MAPO_TOFU_NOODLES = {
+      id: "demo-mapo-tofu-noodles",
+      title: "麻婆豆腐麵",
+      servings: "約 1 人份",
+      time: "約 20 分鐘",
+      cuisines: ["中式", "家常"],
+      cover: "images/recipe-mapo-tofu-noodles.jpg",
+      ingredients: [
+        { name: "家常麵", text: "家常麵 120g", image: "images/ing-chinese-noodles.jpg" },
+        { name: "豬絞肉", text: "豬絞肉 100g", image: "images/ing-ground-pork.jpg" },
+        { name: "嫩豆腐", text: "嫩豆腐 100g", image: "images/ing-silken-tofu.jpg" },
+        { name: "蔥", text: "蔥 1 支", image: "images/ing-scallion.jpg" },
+        { name: "蒜頭", text: "蒜頭 2 粒", image: "images/ing-garlic.jpg" },
+        { name: "乾燥香菇", text: "乾燥香菇 2 片", image: "images/ing-dried-shiitake.jpg" },
+        { name: "麻油", text: "麻油 1/2 小匙", image: "images/ing-sesame-oil.jpg" },
+        { name: "雞高湯", text: "雞高湯 350cc", image: "images/ing-chicken-stock.jpg" },
+        { name: "砂糖", text: "砂糖 1 大匙", image: "images/ing-sugar.jpg" },
+        { name: "醬油", text: "醬油 1 大匙", image: "images/ing-soy.jpg" },
+        { name: "辣豆瓣醬", text: "辣豆瓣醬 1 大匙", image: "images/ing-doubanjiang.jpg" },
+        { name: "辣油", text: "辣油 1 大匙", image: "images/ing-chili-oil.jpg" },
+        { name: "太白粉", text: "太白粉 1 大匙", image: "images/ing-potato-starch.jpg" },
+        { name: "水", text: "水 1 大匙", image: "images/ing-water.jpg" },
+        { name: "鹽", text: "鹽 適量（片中煎絞肉時有標「鹽」，說明未列份量）", image: "images/ing-salt.jpg" }
+      ],
+      steps: [
+        { text: "乾燥香菇切碎，蔥切蔥花，蒜頭切碎，嫩豆腐切丁。", image: "images/step-mapo-prep.jpg", tags: ["備料"] },
+        { text: "熱鍋下蒜頭、香菇同蔥花炒香，放入豬絞肉，灑適量鹽，煎到表面上色後再炒散。", image: "images/step-mapo-pork.jpg", tags: ["煎炒"] },
+        { text: "倒入雞高湯，加砂糖、醬油、辣豆瓣醬同辣油。", image: "images/step-mapo-season.jpg", tags: ["調味"] },
+        { text: "放入豆腐，太白粉加水調成水粉淋入勾芡。", image: "images/step-mapo-thicken.jpg", tags: ["勾芡"] },
+        { text: "另鍋煮家常麵，盛到碗裡，淋上麻油拌勻。", image: "images/step-mapo-noodles.jpg", tags: ["煮麵"] },
+        { text: "把麻婆豆腐淋在麵上，灑蔥花即可。", image: "images/step-mapo-serve.jpg", tags: ["完成"] }
+      ],
+      notes: "麻婆豆腐麵（做法跟 masa_cookingram／Masa Yamashita 短片畫面同字幕、帖文說明寫入）。帖文標題叫「麻婆豆腐麵」，亦寫日文名「ピリ辛マーボー麺」。份量跟帖文：1 人份。片中煎絞肉時有標「鹽」並灑上，但說明未列鹽的份量，所以寫「鹽 適量」，唔好硬套克數。起炒時鍋裡已有油，畫面未標油名；說明裡的麻油 1/2 小匙係麵盛起後淋上拌勻。乾燥香菇 2 片切碎後下鍋，畫面未標明是否先泡發。片中冇計時，時間係按步驟估計約 20 分鐘。留言有人問可不可以改用雞肉或牛肉絞肉，以及建議加綠色蔬菜，都唔係原片配料。",
+      createdAt: Date.now() - 20,
+      updatedAt: Date.now() - 20
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES];
 
     let recipes = load();
     SEED.forEach(demo => {
