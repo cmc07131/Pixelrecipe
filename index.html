@@ -723,7 +723,37 @@
       updatedAt: Date.now() - 5
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO];
+    const DEMO_NEGI_BEEF_SOUP = {
+      id: "demo-negi-beef-soup",
+      title: "大蔥燉牛肉湯",
+      servings: "未標示份量",
+      time: "約 1 小時（兩段各燉 30 分鐘，另加備料同煎香）",
+      cuisines: ["日式", "家常"],
+      cover: "images/recipe-negi-beef-soup.jpg",
+      ingredients: [
+        { name: "牛肋條", text: "牛肋條 適量", image: "images/ing-beef.jpg" },
+        { name: "洋蔥", text: "洋蔥 1 顆，對半切開", image: "images/ing-onion.jpg" },
+        { name: "大蔥", text: "大蔥 適量，切段", image: "images/ing-negi.jpg" },
+        { name: "大蒜", text: "大蒜 適量（選用；帖文說日本甜蔥不夠才加，字幕寫成「（蒜）」）", image: "images/ing-garlic.jpg" },
+        { name: "白蘿蔔", text: "白蘿蔔 適量（削掉外皮、切掉頭尾後對半切塊）", image: "images/ing-daikon.jpg" },
+        { name: "清水", text: "清水 1500ml", image: "images/ing-water.jpg" },
+        { name: "北海道根昆布濃縮高湯", text: "北海道根昆布濃縮高湯 適量", image: "images/ing-kombu-concentrate.jpg" },
+        { name: "青蔥", text: "青蔥 適量（盛碗時鋪在碗底，新鮮斜切片）", image: "images/ing-scallion.jpg" }
+      ],
+      steps: [
+        { text: "洋蔥對半切開。白蘿蔔削掉外皮、切掉頭尾，再對半切塊。大蔥切段。", image: "images/step-nbs-prep.jpg", tags: ["備料"] },
+        { text: "平底鍋煎牛肋條，煎到表面金黃，逼出牛油。", image: "images/step-nbs-sear.jpg", tags: ["煎"] },
+        { text: "原鍋下洋蔥、大蔥（蒜），一樣煎出金黃焦色。", image: "images/step-nbs-aromatics.jpg", tags: ["煎香"] },
+        { text: "燉鍋放入牛肋、洋蔥、大蔥（蒜），倒入 1500ml 清水，加入北海道根昆布濃縮高湯。", image: "images/step-nbs-pot.jpg", tags: ["下鍋"] },
+        { text: "煮滾後撈除浮沫，蓋上燉煮 30 分鐘。開蓋取出洋蔥、大蔥（蒜），再加入蘿蔔，續燉 30 分鐘。", image: "images/step-nbs-daikon.jpg", tags: ["燉"] },
+        { text: "碗底鋪上滿滿青蔥，淋上滾燙的牛肉高湯。", image: "images/recipe-negi-beef-soup.jpg", tags: ["完成"] }
+      ],
+      notes: "大蔥燉牛肉湯（做法跟 cooking___intern／料理實習生 千 短片畫面同字幕、帖文說明寫入）。片頭大字標題叫「大蔥燉牛肉湯」；帖文 hashtag 寫「#大蔥清燉牛肉湯」，盛碗畫面字幕寫「清爽但又濃郁的大蔥牛肉湯」。這裡用片頭標題。作者說第一次喝到是在仙台的牛舌店，那碗是大蔥牛舌湯，回家用牛肋試做。湯底食材是牛肋、洋蔥、大蔥、蘿蔔，調味靠北海道根昆布濃縮高湯。帖文說家裡因為日本甜蔥不夠，又加了一些大蒜一起燉煮；字幕把蒜放在括號裡寫成「（蒜）」，畫面沒有清楚看到蒜瓣，所以大蒜列為選用，不寫份量。清水畫面標 1500ml。濃縮高湯畫面沒有標倒入幾匙；帖文「簡單一匙」是產品文案，不寫進材料份量。牛肋、洋蔥、大蔥、白蘿蔔、青蔥畫面都沒有標克數，一律寫適量。洋蔥只看到一整顆、對半切開。白蘿蔔字幕寫「削掉2層皮 切出頭尾」「對半切塊」。前段燉 30 分鐘後，取出洋蔥、大蔥（蒜），再加入蘿蔔續燉 30 分鐘，所以燉煮合計 60 分鐘，另加備料同煎香。份量沒有標示。盛碗重點是碗底先鋪新鮮斜切青蔥，再淋滾燙牛肉高湯；燉過的大蔥跟洋蔥會先撈出，不留在碗裡。留言有人問撈出來的洋蔥跟大蔥怎麼處理、牛小排可不可以、沒有這罐昆布高湯怎麼替代、碗裡不想放蔥或蒜能不能改放香菜，帖文沒有給替代做法，不當額外材料。",
+      createdAt: Date.now() - 4,
+      updatedAt: Date.now() - 4
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP];
 
     let recipes = load();
     SEED.forEach(demo => {
