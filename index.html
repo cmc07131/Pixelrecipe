@@ -753,7 +753,40 @@
       updatedAt: Date.now() - 4
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP];
+    const DEMO_WATERLESS_SCALLION_CHICKEN = {
+      id: "demo-waterless-scallion-chicken",
+      title: "無水蔥油雞髀",
+      servings: "未標示份量",
+      time: "約 30 分鐘（另加醃最少 1 小時）",
+      cuisines: ["港式", "家常"],
+      cover: "images/recipe-waterless-scallion-chicken.jpg",
+      ingredients: [
+        { name: "雞髀", text: "雞髀 4 隻", image: "images/ing-chicken-thigh.jpg" },
+        { name: "洋蔥", text: "洋蔥 適量，切片鋪滿鍋底", image: "images/ing-onion.jpg" },
+        { name: "乾蔥", text: "乾蔥 適量，切半", image: "images/ing-shallot.jpg" },
+        { name: "薑片", text: "薑片 適量", image: "images/ing-ginger.jpg" },
+        { name: "蔥", text: "蔥 適量，切段；另留部分切絲", image: "images/ing-scallion.jpg" },
+        { name: "熟油", text: "熟油 適量（最後淋上）", image: "images/ing-cooking-oil.jpg" },
+        { name: "生抽", text: "生抽 2 湯匙（醃料，見 @petite.home.kitchen 參考食譜）", image: "images/ing-soy.jpg" },
+        { name: "蠔油", text: "蠔油 1 湯匙（醃料，見 @petite.home.kitchen 參考食譜）", image: "images/ing-oyster-sauce.jpg" },
+        { name: "老抽", text: "老抽 1 茶匙（醃料，見 @petite.home.kitchen 參考食譜）", image: "images/ing-soy.jpg" },
+        { name: "紹興酒", text: "紹興酒 1 湯匙（醃料，見 @petite.home.kitchen 參考食譜）", image: "images/ing-sake.jpg" },
+        { name: "砂糖", text: "砂糖 1 茶匙（醃料，見 @petite.home.kitchen 參考食譜）", image: "images/ing-sugar.jpg" },
+        { name: "白胡椒粉", text: "白胡椒粉 適量（醃料，見 @petite.home.kitchen 參考食譜）", image: "images/ing-white-pepper.jpg" }
+      ],
+      steps: [
+        { text: "雞髀抹乾，加入醃料塗抹均勻，醃最少 1 小時。", image: "images/step-wsc-marinate.jpg", tags: ["醃"] },
+        { text: "鍋底鋪滿洋蔥，再放乾蔥、薑片同蔥段。", image: "images/step-wsc-bed.jpg", tags: ["鋪底"] },
+        { text: "放上醃好的雞髀，皮向上，再把剩餘醃汁全部倒進去。", image: "images/step-wsc-arrange.jpg", tags: ["下鍋"] },
+        { text: "蓋上鍋蓋，煮約 30 分鐘，中途盡量不要開蓋。洋蔥同蔥會出汁，所以完全不用加水。", image: "images/step-wsc-cover.jpg", tags: ["燜煮"] },
+        { text: "鋪上蔥絲，淋上熟油。鍋底的洋蔥、蔥同雞汁可以撈白飯。", image: "images/recipe-waterless-scallion-chicken.jpg", tags: ["完成"] }
+      ],
+      notes: "無水蔥油雞髀（做法跟 mr.bellywongs／Evan & Nicole 短片畫面同字幕、帖文說明寫入）。片中字幕同帖文都叫「無水蔥油雞髀」，英文字幕寫 waterless scallion oil chicken thigh。作者說跟咗 @petite.home.kitchen 的無水蒸蔥油雞髀食譜，並寫「食譜參考／Credit：@petite.home.kitchen」。本片沒有列出醃料。留言有人問點樣醃、醃雞材料是什麼、連結找不到。醃料份量取自 petite.home.kitchen 公開食譜「無水蒸蔥油雞髀」：生抽 2 湯匙、蠔油 1 湯匙、老抽 1 茶匙、紹興酒 1 湯匙、砂糖 1 茶匙、白胡椒粉適量，不是本片字幕。該參考食譜寫雞髀 4 隻、洋蔥 1 個、乾蔥 4 粒、薑 8 片、蔥 7–8 條、熟油適量，份量約 3–4 人；本片鍋裡看得到 4 隻雞髀，所以雞髀寫 4 隻，其餘蔬菜本片沒有標數量，寫適量。本片沒有標示份量。醃最少一個鐘是本片字幕。蓋上煮約半個鐘、中途盡量不要開蓋、完全不用加水，也是本片字幕。參考食譜的火候是中火聽到滾起再轉小火煮約 20–25 分鐘，跟本片「約 30 分鐘」不同，這裡跟本片。片頭有淋熟油在蔥絲上。片尾字幕說把最後的雞汁撈埋白飯；帖文也說鍋底的洋蔥、蔥同雞汁撈白飯好好食。",
+      createdAt: Date.now() - 3,
+      updatedAt: Date.now() - 3
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN];
 
     let recipes = load();
     SEED.forEach(demo => {
