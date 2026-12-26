@@ -820,7 +820,38 @@
       updatedAt: Date.now() - 2
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN, DEMO_LANCASHIRE_HOTPOT];
+    const DEMO_STAMPED_BUTTER_COOKIES = {
+      id: "demo-stamped-butter-cookies",
+      title: "MOMMY OVEN 壓模牛油曲奇",
+      servings: "約 12–15 塊",
+      time: "牛油、蛋黃提前 1 小時放室溫；冷藏 30 分鐘至 1 小時；160°C 焗 10–12 分鐘；出爐後在烤盤放涼 10 分鐘",
+      cuisines: ["烘焙", "甜點"],
+      cover: "images/recipe-stamped-butter-cookies.jpg",
+      ingredients: [
+        { name: "無鹽牛油", text: "無鹽牛油 55 克（室溫軟化）", image: "images/ing-butter.jpg" },
+        { name: "糖粉", text: "糖粉 40 克", image: "images/ing-icing-sugar.jpg" },
+        { name: "鹽", text: "鹽 0.5 克（一小撮）", image: "images/ing-salt.jpg" },
+        { name: "蛋黃", text: "蛋黃 1 個（室溫）", image: "images/ing-egg-yolk.jpg" },
+        { name: "雲呢拿香精", text: "雲呢拿香精 數滴", image: "images/ing-vanilla.jpg" },
+        { name: "粟粉", text: "粟粉 5 克", image: "images/ing-potato-starch.jpg" },
+        { name: "原味（擇一）", text: "原味（擇一）：麵粉 100 克", image: "images/ing-flour.jpg" },
+        { name: "焙茶味（擇一）", text: "焙茶味（擇一）：麵粉 94–96 克 ＋ 焙茶粉 4–6 克（濃淡自選，與麵粉一起過篩）", image: "images/ing-hojicha.jpg" },
+        { name: "咖啡味・即溶咖啡粉（擇一）", text: "咖啡味（擇一）：即溶咖啡粉 2–3 克（先以 1 茶匙溫水／溫奶化開，連蛋黃加入），麵粉維持 100 克", image: "images/ing-coffee-powder.jpg" },
+        { name: "咖啡味・Espresso 細粉（擇一）", text: "咖啡味（擇一）：Espresso 細粉 3–4 克（與麵粉一起過篩），麵粉扣減為 96–97 克", image: "images/ing-coffee-powder.jpg" }
+      ],
+      steps: [
+        { text: "準備：牛油、蛋黃提前 1 小時放室溫；焗爐預熱至 160°C。", image: "images/step-sbc-prep.jpg", tags: ["準備"] },
+        { text: "濕料：牛油輕壓拌軟（不需打發），拌入糖粉與鹽至無乾粉；再加入蛋黃與香精（或咖啡液）拌勻。", image: "images/step-sbc-wet.jpg", tags: ["拌合"] },
+        { text: "成團：篩入粉類，用刮刀「切拌／壓拌」至無乾粉（避免畫圈出筋），隔烘焙紙輕壓成團。", image: "images/step-sbc-dough.jpg", tags: ["成團"] },
+        { text: "冷藏與壓模：擀至 4–5 毫米厚，冷藏 30 分鐘至 1 小時；模具沾少量麵粉快速壓模（若黏軟就先冰 20–30 分鐘）。", image: "images/step-sbc-stamp.jpg", tags: ["壓模"] },
+        { text: "烤焗與放涼：160°C 焗 10–12 分鐘；出爐後先在烤盤放涼 10 分鐘，再移至涼架完全冷卻。", image: "images/step-sbc-bake.jpg", tags: ["焗"] }
+      ],
+      notes: "MOMMY OVEN 壓模牛油曲奇，減半配方，約 12–15 塊。份量只跟貼上的減半配方，沒有另加克數。做法是糖油拌合、不打發。麵粉與風味變化擇一：原味用麵粉 100 克；焙茶味用麵粉 94–96 克加焙茶粉 4–6 克；咖啡味可選即溶咖啡粉 2–3 克（麵粉維持 100 克），或 Espresso 細粉 3–4 克（麵粉扣減為 96–97 克）。三種風味都寫在材料表，標明擇一，不是三份配方加在一起。",
+      createdAt: Date.now() - 1,
+      updatedAt: Date.now() - 1
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN, DEMO_LANCASHIRE_HOTPOT, DEMO_STAMPED_BUTTER_COOKIES];
 
     let recipes = load();
     SEED.forEach(demo => {
