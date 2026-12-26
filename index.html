@@ -786,7 +786,41 @@
       updatedAt: Date.now() - 3
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN];
+    const DEMO_LANCASHIRE_HOTPOT = {
+      id: "demo-lancashire-hotpot",
+      title: "蘭開夏燴羊肉 Lancashire hotpot",
+      servings: "4 人份",
+      time: "準備 20 分鐘，烹調 1 小時 40 分鐘",
+      cuisines: ["英式", "西式", "焗"],
+      cover: "images/recipe-lancashire-hotpot.jpg",
+      ingredients: [
+        { name: "滴油或牛油", text: "滴油或牛油 100g", image: "images/ing-butter.jpg" },
+        { name: "炆羊肉", text: "炆羊肉 900g，切大塊", image: "images/ing-stewing-lamb.jpg" },
+        { name: "羊腰", text: "羊腰 3 個，切片，去掉脂肪", image: "images/ing-lamb-kidney.jpg" },
+        { name: "洋蔥", text: "洋蔥 2 個（中等），切碎", image: "images/ing-onion.jpg" },
+        { name: "紅蘿蔔", text: "紅蘿蔔 4 條，去皮切片", image: "images/ing-carrot.jpg" },
+        { name: "普通麵粉", text: "普通麵粉 25g", image: "images/ing-flour.jpg" },
+        { name: "喼汁", text: "喼汁（Worcestershire sauce）2 茶匙", image: "images/ing-worcestershire.jpg" },
+        { name: "羊肉湯或雞湯", text: "羊肉湯或雞湯 500ml", image: "images/ing-chicken-stock.jpg" },
+        { name: "月桂葉", text: "月桂葉 2 片", image: "images/ing-bay-leaf.jpg" },
+        { name: "薯仔", text: "薯仔 900g，去皮切片", image: "images/ing-potato.jpg" }
+      ],
+      steps: [
+        { text: "焗爐預熱至 160°C（風扇 140°C／煤氣 3）。", image: "images/step-lh-oven.jpg", tags: ["預熱"] },
+        { text: "大淺砂鍋放入少許滴油或牛油（全部共 100g），分批把 900g 切大塊的炆羊肉煎香，盛起；再同樣煎 3 個已去脂肪並切片的羊腰。", image: "images/step-lh-brown.jpg", tags: ["煎香"] },
+        { text: "同一鍋再加少許滴油或牛油，炒 2 個切碎的中等洋蔥同 4 條去皮切片的紅蘿蔔，炒至金黃。", image: "images/step-lh-veg.jpg", tags: ["炒香"] },
+        { text: "灑上 25g 普通麵粉，煮兩分鐘左右，淋 2 茶匙喼汁，倒入 500ml 羊肉湯或雞湯，煮滾。", image: "images/step-lh-gravy.jpg", tags: ["煮汁"] },
+        { text: "拌入煎好的羊肉同羊腰，以及 2 片月桂葉，然後熄火。", image: "images/step-lh-gravy.jpg", tags: ["拌勻"] },
+        { text: "把 900g 去皮切片的薯仔鋪在肉上面，再淋少許滴油或牛油。", image: "images/step-lh-potato.jpg", tags: ["鋪薯"] },
+        { text: "蓋上蓋，放入焗爐焗約 1½ 小時，直至薯仔煮熟。", image: "images/step-lh-oven.jpg", tags: ["焗"] },
+        { text: "揭蓋，在薯仔上再掃少許滴油或牛油，調高焗爐溫度把薯仔焗至金黃，或改用烤架焗 5–8 分鐘至金黃。", image: "images/recipe-lancashire-hotpot.jpg", tags: ["完成"] }
+      ],
+      notes: "蘭開夏燴羊肉 Lancashire hotpot。份量同做法只跟一個來源：BBC Good Food，James Martin，Lancashire hotpot，https://www.bbcgoodfood.com/recipes/lancashire-hotpot（Good Food magazine, February 2009）。來源寫 Serves 4、Prep 20 mins、Cook 1 hr and 40 mins。這個來源有羊腰：3 個羊腰，切片並去掉脂肪，所以材料有羊腰。滴油或牛油共 100g，分幾次用。來源沒有另列鹽或胡椒，所以沒有補。",
+      createdAt: Date.now() - 2,
+      updatedAt: Date.now() - 2
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN, DEMO_LANCASHIRE_HOTPOT];
 
     let recipes = load();
     SEED.forEach(demo => {
