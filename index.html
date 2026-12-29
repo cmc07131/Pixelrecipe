@@ -851,7 +851,48 @@
       updatedAt: Date.now() - 1
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN, DEMO_LANCASHIRE_HOTPOT, DEMO_STAMPED_BUTTER_COOKIES];
+    const DEMO_JAPANESE_CURRY_CHICKEN = {
+      id: "demo-japanese-curry-chicken",
+      title: "日式咖喱雞",
+      servings: "8 人份",
+      time: "準備 20 分鐘，烹調 50 分鐘（共 1 小時 10 分鐘）",
+      cuisines: ["日式", "家常"],
+      cover: "images/recipe-japanese-curry-chicken.jpg",
+      ingredients: [
+        { name: "黃洋蔥", text: "黃洋蔥 2 個（大；1.5 lb，670 g），切厚角", image: "images/ing-onion.jpg" },
+        { name: "紅蘿蔔", text: "紅蘿蔔 2 條（6.7 oz，190 g），去皮，切滾刀塊", image: "images/ing-carrot.jpg" },
+        { name: "薯仔", text: "Yukon Gold 薯仔 3 個（15 oz，432 g），去皮切四份", image: "images/ing-potato.jpg" },
+        { name: "薑", text: "新鮮薑蓉 1 茶匙", image: "images/ing-ginger.jpg" },
+        { name: "蒜", text: "蒜 2 瓣，剁碎", image: "images/ing-garlic.jpg" },
+        { name: "蘋果", text: "蘋果 ½ 個（6 oz，170 g），磨蓉", image: "images/ing-apple.jpg" },
+        { name: "去骨去皮雞髀肉", text: "去骨去皮雞髀肉 1½ lb，切一口大小", image: "images/ing-chicken.jpg" },
+        { name: "黑胡椒", text: "新鮮磨黑胡椒", image: "images/ing-black-pepper.jpg" },
+        { name: "中性油", text: "中性油 1½ 湯匙（炒用）", image: "images/ing-cooking-oil.jpg" },
+        { name: "雞湯", text: "雞湯 4 杯（想低鈉可用清水，或一半雞湯一半清水）", image: "images/ing-chicken-stock.jpg" },
+        { name: "蜂蜜", text: "蜂蜜 1 湯匙", image: "images/ing-honey.jpg" },
+        { name: "豉油", text: "豉油 1 湯匙", image: "images/ing-soy.jpg" },
+        { name: "茄汁", text: "茄汁 1 湯匙", image: "images/ing-ketchup.jpg" },
+        { name: "日式咖喱磚", text: "日式咖喱磚 1 盒（7–8 oz 或 200–230 g）", image: "images/ing-curry-roux.jpg" },
+        { name: "日本短粒米白飯", text: "煮熟日本短粒米白飯 8 人份（上碟用）", image: "images/ing-rice.jpg" },
+        { name: "福神漬", text: "福神漬（日式紅色醃菜，可選）", image: "images/ing-fukujinzuke.jpg" }
+      ],
+      steps: [
+        { text: "備料：2 個大黃洋蔥切厚角。2 條紅蘿蔔去皮，切滾刀塊。3 個 Yukon Gold 薯仔去皮切四份，浸水 15 分鐘去掉多餘澱粉。薑磨蓉，量 1 茶匙，備用；蒜 2 瓣剁碎，備用。½ 個蘋果切四份，去芯去皮，磨蓉備用。1½ lb 去骨去皮雞髀肉去掉多餘脂肪，切一口大小，建議斜切，灑新鮮磨黑胡椒。", image: "images/step-jcc-prep.jpg", tags: ["備料"] },
+        { text: "大鍋中火，下 1½ 湯匙中性油，加入洋蔥。間中翻炒，炒至透明變軟，約 5 分鐘。", image: "images/step-jcc-onion.jpg", tags: ["炒香"] },
+        { text: "加入剁碎的蒜同薑蓉，拌勻。", image: "images/step-jcc-aromatics.jpg", tags: ["炒香"] },
+        { text: "加入雞肉，頻頻翻炒，炒至表面不再粉紅。如果洋蔥開始太焦，可暫時轉中小火。", image: "images/step-jcc-chicken.jpg", tags: ["炒雞"] },
+        { text: "倒入 4 杯雞湯（想低鈉可改用清水，或一半雞湯一半清水）。加入蘋果蓉、1 湯匙蜂蜜、1 湯匙豉油、1 湯匙茄汁。再加入紅蘿蔔同 Yukon Gold 薯仔。湯汁應剛剛蓋過材料。", image: "images/step-jcc-simmer.jpg", tags: ["下湯"] },
+        { text: "蓋上蓋，中小火煮 15 分鐘，間中攪拌（如果材料完全浸在湯裡，就開蓋煮）。滾起後用密網勺撇去浮沫。繼續蓋煮，直至木籤能穿過紅蘿蔔同薯仔。", image: "images/step-jcc-simmer.jpg", tags: ["燉"] },
+        { text: "熄火。從 1 盒日式咖喱磚取 1–2 塊，放在一勺煮汁裡，用匙或筷子慢慢溶開，再拌入鍋中。其餘咖喱磚每次 2 塊，重複至全部溶完。", image: "images/step-jcc-roux.jpg", tags: ["溶咖喱磚"] },
+        { text: "開蓋，中小火煮，頻頻攪拌，直至咖喱變稠，約 5–10 分鐘。太稠可加水稀釋。攪拌時留意鍋底，以免黏底燒焦。", image: "images/step-jcc-thicken.jpg", tags: ["收汁"] },
+        { text: "咖喱配蒸熟的日本短粒米白飯。喜歡的話可配福神漬（日式紅色醃菜）。", image: "images/recipe-japanese-curry-chicken.jpg", tags: ["完成"] }
+      ],
+      notes: "日式咖喱雞。份量同做法只跟一個來源：Just One Cookbook，Namiko Hirasawa Chen，Japanese Chicken Curry，https://www.justonecookbook.com/simple-chicken-curry（原文 2013 年 3 月 19 日刊出，2021 年 10 月修訂）。來源寫 Servings: 8、Prep 20 minutes、Cook 50 minutes、Total 1 hour 10 minutes。做法用日式咖喱磚：熄火後每次 1–2 塊放在一勺煮汁裡溶開，再拌回鍋中。來源寫一般大盒市售咖喱磚約 8–12 人份，有些牌子的小盒是 4 人份。薯仔浸水 15 分鐘是備料步驟。來源沒有另列鹽的份量（只有自製無鹽咖喱磚才建議試味後加鹽），所以沒有補。福神漬是可選配菜。",
+      createdAt: Date.now(),
+      updatedAt: Date.now()
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN, DEMO_LANCASHIRE_HOTPOT, DEMO_STAMPED_BUTTER_COOKIES, DEMO_JAPANESE_CURRY_CHICKEN];
 
     let recipes = load();
     SEED.forEach(demo => {
