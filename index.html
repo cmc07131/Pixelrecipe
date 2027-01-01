@@ -892,7 +892,42 @@
       updatedAt: Date.now()
     };
 
-    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN, DEMO_LANCASHIRE_HOTPOT, DEMO_STAMPED_BUTTER_COOKIES, DEMO_JAPANESE_CURRY_CHICKEN];
+
+    const DEMO_SUKIYAKI_PAELLA = {
+      id: "demo-sukiyaki-paella",
+      title: "壽喜燒風和風西班牙飯",
+      servings: "2–3 人份",
+      time: "未標示總時間（步驟寫明：生米炒約 1 分鐘；弱中火煮 15–20 分鐘；熄火焗 5 分鐘；中火 30 秒焗飯焦）",
+      cuisines: ["日式", "家常"],
+      cover: "images/recipe-sukiyaki-paella.jpg",
+      ingredients: [
+        { name: "米", text: "米 2 合", image: "images/ing-raw-rice.jpg" },
+        { name: "牛肉薄片", text: "牛肉薄片 250 g", image: "images/ing-beef-slices.jpg" },
+        { name: "舞茸", text: "舞茸 1 包", image: "images/ing-maitake.jpg" },
+        { name: "長蔥", text: "長蔥 1 條", image: "images/ing-negi.jpg" },
+        { name: "蛋黃", text: "蛋黃 1 個", image: "images/ing-egg-yolk.jpg" },
+        { name: "牛脂", text: "牛脂 1 塊（來源寫「1個」，沒有寫重量）", image: "images/ing-beef-tallow.jpg" },
+        { name: "水", text: "水 400 ml", image: "images/ing-water.jpg" },
+        { name: "豉油", text: "豉油 4 湯匙", image: "images/ing-soy.jpg" },
+        { name: "味醂", text: "味醂 4 湯匙", image: "images/ing-mirin.jpg" },
+        { name: "清酒", text: "清酒（酒）2 湯匙", image: "images/ing-sake.jpg" },
+        { name: "糖", text: "糖 2 湯匙", image: "images/ing-sugar.jpg" },
+        { name: "日式顆粒高湯", text: "日式顆粒高湯 1 茶匙", image: "images/ing-seasoning-powder.jpg" }
+      ],
+      steps: [
+        { text: "舞茸撕成一口大小，長蔥斜切。", image: "images/step-skp-prep.jpg", tags: ["備料"] },
+        { text: "平底鍋放入牛脂，下舞茸和長蔥煎出焦香，再下牛肉略炒。", image: "images/step-skp-sear.jpg", tags: ["煎香"] },
+        { text: "加入生米，一邊讓牛肉的油裹住米，一邊炒約 1 分鐘。", image: "images/step-skp-rice.jpg", tags: ["炒米"] },
+        { text: "加入水 400 ml、豉油 4 湯匙、味醂 4 湯匙、清酒 2 湯匙、糖 2 湯匙和日式顆粒高湯 1 茶匙，輕輕拌勻，把米攤平，再把材料排好。", image: "images/step-skp-liquid.jpg", tags: ["下調味汁"] },
+        { text: "煮滾後蓋上蓋，弱中火煮 15–20 分鐘；熄火焗 5 分鐘，再以中火加熱 30 秒，做出飯焦。", image: "images/step-skp-simmer.jpg", tags: ["炊煮"] },
+        { text: "放上蛋黃即成。", image: "images/recipe-sukiyaki-paella.jpg", tags: ["完成"] }
+      ],
+      notes: "壽喜燒風和風西班牙飯（すき焼きパエリア）。來源：Instagram @yutagohan_（ゆた｜愛する妻にうまい飯），https://www.instagram.com/reel/DhoiD_rNGp0/（分享連結 https://www.instagram.com/share/GKHypr5Do 轉到此處）。份量同做法照帖文說明：材料寫 2〜3人分，米 2合，牛薄切り肉 250g，舞茸 1パック，長ねぎ 1本，卵黄 1個，牛脂 1個。調味汁：水 400ml、醤油 大さじ4、みりん 大さじ4、酒 大さじ2、砂糖 大さじ2、和風顆粒だし 小さじ1。帖文沒有寫總時間，所以沒有補。帖文介紹這是壽喜燒和西班牙飯（paella）結合的和風飯，一個平底鍋先炒後炊。重點：牛肉炒太久會變硬，起初略炒即可；讓牛肉的油和舞茸的鮮味被米吸收，味道更濃。",
+      createdAt: Date.now(),
+      updatedAt: Date.now()
+    };
+
+    const SEED = [DEMO, DEMO_GOULASH, DEMO_SHOGAYAKI, DEMO_OYAKODON, DEMO_STUFATO, DEMO_MAYOU_RICE, DEMO_CREAM_MUSHROOM_CHICKEN, DEMO_POTATO_WINGS, DEMO_SHIOKOMBU_CABBAGE, DEMO_MAPO_TOFU_NOODLES, DEMO_ONE_POT_MACARONI_CHEESE, DEMO_SALMON_KALE_RISOTTO, DEMO_NEGI_BEEF_SOUP, DEMO_WATERLESS_SCALLION_CHICKEN, DEMO_LANCASHIRE_HOTPOT, DEMO_STAMPED_BUTTER_COOKIES, DEMO_JAPANESE_CURRY_CHICKEN, DEMO_SUKIYAKI_PAELLA];
 
     let recipes = load();
     SEED.forEach(demo => {
